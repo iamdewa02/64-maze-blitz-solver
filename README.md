@@ -1,6 +1,10 @@
 # 64-Maze Blitz solver
 
-Entry for the make.fun bounty "64-Maze Blitz: Fastest Python Solver Wins".
+![make.fun badge](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.svg)
+![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/iamdewa02/64-maze-blitz-solver/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/iamdewa02/64-maze-blitz-solver/reward.svg)
+
+Entry for the make.fun bounty [64-Maze Blitz: Fastest Python Solver Wins](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142).
 
 `main.py` (Python 3.13, standard library only) reads the batch from the
 only file in `/input` (`<id>.in`) and writes answers to
